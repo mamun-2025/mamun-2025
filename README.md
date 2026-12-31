@@ -43,7 +43,7 @@ A Django-based E-commerce Backend designed to handle essential online shopping o
 
 **Project Links:**
 - [GitHub Repository](https://github.com/mamun-2025/ShopSphere)
-- [Live Application](https://shopsphere-2nfj.onrender.com/)
+- [Live Application](https://shopsphere-2nfj.onrender.com/products)
 - [Swagger API Documentation](https://shopsphere-2nfj.onrender.com/api/docs/)
 
 ---
