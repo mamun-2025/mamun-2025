@@ -1,45 +1,66 @@
-Professional GitHub README for Junior Backend Developer
-# 🚀 Junior Backend Developer | Python & Django Enthusiast
+# 🚀 Junior Backend Developer | Python & Django
 
-I am a dedicated **Junior Backend Developer** specializing in **Python** and **Django**, focused on building **scalable, secure, and user-centric backend systems**.  
+I am an aspiring **Junior Backend Developer** focused on building practical, secure, and maintainable backend applications using **Python, Django, and Django REST Framework**.
 
-I have hands-on experience in **REST API development, backend architecture, PostgreSQL, JWT authentication**, and I am also familiar with **Redis and Docker** for performance optimization and deployment.  
+I have hands-on experience developing REST APIs, working with PostgreSQL, implementing JWT authentication, managing e-commerce business logic, and integrating third-party payment services.
 
-Currently, I am working on real-world projects to strengthen my skills in **Django REST Framework, database design, and cloud deployment**, continuously learning to deliver high-quality software solutions.
-
+Currently, I am developing **ShopSphere**, a Django-based E-commerce Backend project to strengthen my backend engineering, database design, API development, and deployment skills.
 
 ---
 
 ### 🛠️ Technical Proficiency
 
-| **Area** | **Technologies** |
+| Area | Technologies |
 | :--- | :--- |
-| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django_REST-ff1709?style=flat&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) |
-| **Real-time & DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Channels](https://img.shields.io/badge/Django_Channels-092E20?style=flat&logo=django) |
-| **Database & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat&logo=neon&logoColor=black) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white) |
-| **Deployment** | ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) |
+| **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django_REST-ff1709?style=flat&logo=django&logoColor=white) |
+| **Authentication** | ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![RBAC](https://img.shields.io/badge/RBAC-Authentication-blue?style=flat) |
+| **Database** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat&logo=neon&logoColor=black) |
+| **Media & Payment** | ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white) ![SSLCommerz](https://img.shields.io/badge/SSLCommerz-Sandbox-green?style=flat) |
+| **API Documentation** | ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black) ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat&logo=openapiinitiative&logoColor=white) |
+| **Deployment & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) |
 
 ---
 
-### 📂 Key Projects
+### 📂 Featured Project
 
-#### 💬 [Real-Time Chat Application](https://github.com/mamun-2025/real-time-chat-app)
-* **Overview:** A secure messaging platform featuring room-based and private chat functionality.
-* **Tech Stack:** Django, Django Rest Framework (DRF), WebSockets.
-* **Highlight:** Implemented complex API logic for real-time data flow.
+#### 🛒 [ShopSphere — E-commerce Backend](https://github.com/mamun-2025/ShopSphere)
 
-#### 📝 [Smart Tech Blog](https://github.com/mamun-2025/smart-tech-blog)
-* **Overview:** A dynamic blogging platform with full CRUD operations and responsive UI.
-* **Tech Stack:** Django, Tailwind CSS, PostgreSQL.
-* **Highlight:** Focused on SEO-friendly architecture and clean database schema.
+A Django-based E-commerce Backend designed to handle essential online shopping operations through modular applications and RESTful APIs.
 
-#### 📋 [Task Management System](https://github.com/mamun-2025/task-management-system)
-* **Overview:** A productivity tool for managing personal tasks and project deadlines.
-* **Tech Stack:** Python, Django, JavaScript.
+**Key Features:**
+- Custom User Authentication and Role-Based Access Control
+- Product, Category and Inventory Management
+- Shopping Cart and Wishlist
+- Product Reviews and Ratings
+- Checkout and Order Processing
+- Tax, Shipping and Coupon Management
+- SSLCommerz Sandbox Payment Integration
+- Payment Verification and IPN Handling
+- PDF Invoice Generation
+
+**Tech Stack:** Python, Django, Django REST Framework, PostgreSQL, JWT, Cloudinary, SSLCommerz.
+
+**Project Links:**
+- [GitHub Repository](https://github.com/mamun-2025/ShopSphere)
+- [Live Application](https://shopsphere-2nfj.onrender.com/)
+- [Swagger API Documentation](https://shopsphere-2nfj.onrender.com/api/docs/)
 
 ---
 
-### 📊 Activity Graph
+### 📚 Currently Learning
+
+- PostgreSQL and Database Optimization
+- Django Transactions and Service Layer
+- Automated Testing with Django and DRF
+- Backend Security and API Best Practices
+- Redis and Celery
+- CI/CD and Production Monitoring
+- Data Structures and Algorithms
+
+---
+
+### 📊 GitHub Activity
 
 ![Mamun's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mamun-2025&theme=tokyonight)
 
@@ -47,18 +68,18 @@ Currently, I am working on real-world projects to strengthen my skills in **Djan
 
 ### 📫 Contact Details
 
-* **Email:** beparimamun708@gmail.com
-* **LinkedIn:** [linkedin.com/in/mamun-bepari](https://linkedin.com/in/mamun-bepari-8b367a378)
-* **GitHub:** [github.com/mamun-2025](https://github.com/mamun-2025)
+- **Email:** beparimamun708@gmail.com
+- **LinkedIn:** [linkedin.com/in/mamun-bepari](https://linkedin.com/in/mamun-bepari-8b367a378)
+- **GitHub:** [github.com/mamun-2025](https://github.com/mamun-2025)
 
 ---
 
-## 🌟 Tips for Recruiters
+### 🌟 Career Objective
 
-- All projects are **live deployed** and **fully functional**  
-- Ready to contribute as a **Junior Backend Developer** in Python & Django projects  
-- Familiar with **modern backend tools** like Redis, Docker, JWT Authentication, and REST API design
+- Seeking a **Junior Backend Developer** opportunity.
+- Interested in building secure and maintainable Python/Django applications.
+- Continuously improving backend engineering skills through practical development.
 
 ---
-*“I believe in writing code that is not only functional but also maintainable and clean.”*
 
+*“I believe in writing code that is not only functional but also secure, maintainable, and reliable.”* 🚀
