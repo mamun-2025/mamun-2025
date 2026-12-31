@@ -1,85 +1,97 @@
-# 🚀 Junior Backend Developer | Python & Django
 
-I am an aspiring **Junior Backend Developer** focused on building practical, secure, and maintainable backend applications using **Python, Django, and Django REST Framework**.
+# Hi, I'm Mamun Bepari 👋
 
-I have hands-on experience developing REST APIs, working with PostgreSQL, implementing JWT authentication, managing e-commerce business logic, and integrating third-party payment services.
+### Junior Backend Developer | Python | Django | Django REST Framework
 
-Currently, I am developing **ShopSphere**, a Django-based E-commerce Backend project to strengthen my backend engineering, database design, API development, and deployment skills.
+I am an aspiring Junior Backend Developer from Bangladesh, focused on building practical, secure, and maintainable backend applications.
 
----
+I enjoy developing REST APIs, working with relational databases, implementing authentication, and solving backend engineering problems.
 
-### 🛠️ Technical Proficiency
-
-| Area | Technologies |
-| :--- | :--- |
-| **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
-| **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django_REST-ff1709?style=flat&logo=django&logoColor=white) |
-| **Authentication** | ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![RBAC](https://img.shields.io/badge/RBAC-Authentication-blue?style=flat) |
-| **Database** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat&logo=neon&logoColor=black) |
-| **Media & Payment** | ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white) ![SSLCommerz](https://img.shields.io/badge/SSLCommerz-Sandbox-green?style=flat) |
-| **API Documentation** | ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black) ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat&logo=openapiinitiative&logoColor=white) |
-| **Deployment & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) |
+Currently, I am improving my backend development skills through my main portfolio project, **ShopSphere**.
 
 ---
 
-### 📂 Featured Project
+## 🚀 About Me
 
-#### 🛒 [ShopSphere — E-commerce Backend](https://github.com/mamun-2025/ShopSphere)
+- 🐍 Focused on Python and Django Backend Development.
+- 🔧 Building REST APIs with Django REST Framework.
+- 🗄️ Working with PostgreSQL and Django ORM.
+- 🔐 Learning backend security and authentication best practices.
+- 🧩 Practicing Data Structures and Algorithms.
+- 💻 Solved 50+ problems on LeetCode.
+- 🎯 Seeking a Junior Backend Developer opportunity.
 
-A Django-based E-commerce Backend designed to handle essential online shopping operations through modular applications and RESTful APIs.
+---
 
-**Key Features:**
-- Custom User Authentication and Role-Based Access Control
-- Product, Category and Inventory Management
-- Shopping Cart and Wishlist
-- Product Reviews and Ratings
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, JavaScript (Basic) |
+| Backend | Django, Django REST Framework |
+| API | REST API, JWT, CRUD |
+| Database | PostgreSQL, SQLite |
+| ORM | Django ORM |
+| Authentication | JWT, Session Authentication |
+| Tools | Git, GitHub, Postman, VS Code |
+| Deployment | Docker, Render |
+| Other | Cloudinary, Swagger, ReDoc |
+
+---
+
+## 📌 Featured Project
+
+### 🛒 ShopSphere — E-commerce Backend
+
+A Django-based e-commerce backend project built with modular applications and RESTful APIs.
+
+**Key Features**
+- Custom User Authentication
+- Product and Category Management
+- Shopping Cart
 - Checkout and Order Processing
-- Tax, Shipping and Coupon Management
-- SSLCommerz Sandbox Payment Integration
-- Payment Verification and IPN Handling
-- PDF Invoice Generation
+- Payment Integration using SSLCommerz Sandbox
+- API Documentation with Swagger and ReDoc
+- PostgreSQL Database Integration
+- Cloudinary Media Storage
+- Docker Configuration
 
-**Tech Stack:** Python, Django, Django REST Framework, PostgreSQL, JWT, Cloudinary, SSLCommerz.
+**Technology Stack**
 
-**Project Links:**
-- [GitHub Repository](https://github.com/mamun-2025/ShopSphere)
+Python · Django · Django REST Framework · PostgreSQL · JWT · Docker · Cloudinary
+
+**Project Links**
+
 - [Live Application](https://shopsphere-2nfj.onrender.com/products)
 - [Swagger API Documentation](https://shopsphere-2nfj.onrender.com/api/docs/)
+- [ReDoc Documentation](https://shopsphere-2nfj.onrender.com/api/redoc/)
+- [Source Code](https://github.com/mamun-2025/ShopSphere)
 
 ---
 
-### 📚 Currently Learning
+## 📚 Currently Learning
 
+- Advanced Python and OOP
+- Django REST Framework
 - PostgreSQL and Database Optimization
-- Django Transactions and Service Layer
 - Automated Testing with Django and DRF
-- Backend Security and API Best Practices
-- Redis and Celery
-- CI/CD and Production Monitoring
 - Data Structures and Algorithms
+- Backend Security and API Best Practices
 
 ---
 
-### 📊 GitHub Activity
+## 🌐 Connect With Me
 
-![Mamun's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mamun-2025&theme=tokyonight)
-
----
-
-### 📫 Contact Details
-
+- **Portfolio:** https://zingy-sfogliatella-37532b.netlify.app/
+- **GitHub:** https://github.com/mamun-2025
+- **LinkedIn:** https://www.linkedin.com/in/mamun-bepari-8b367a378/
+- **LeetCode:** https://leetcode.com/u/uGgw0N3xgQ/
 - **Email:** beparimamun708@gmail.com
-- **LinkedIn:** [linkedin.com/in/mamun-bepari](https://linkedin.com/in/mamun-bepari-8b367a378)
-- **GitHub:** [github.com/mamun-2025](https://github.com/mamun-2025)
 
 ---
 
-### 🌟 Career Objective
+### 💡 My Goal
 
-- Seeking a **Junior Backend Developer** opportunity.
-- Interested in building secure and maintainable Python/Django applications.
-- Continuously improving backend engineering skills through practical development.
+To become a skilled Backend Developer by continuously learning, building practical projects, writing maintainable code, and improving problem-solving skills.
 
----
-
-*“I believe in writing code that is not only functional but also secure, maintainable, and reliable.”* 🚀
+*"Learn, Build, Test, Improve, and Grow."* 🚀
